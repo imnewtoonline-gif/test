@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+
+:root {
+  --cream: #f5f0e7;
+  --ink: #1f241d;
+  --green: #344b38;
+  --orange: #d77a42;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: 'DM Sans', sans-serif; }
+a { color: inherit; text-decoration: none; }
+.page { min-height: 100vh; overflow: hidden; }
+.nav { height: 82px; padding: 0 7vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(31,36,29,.12); }
+.brand { font-size: 18px; font-weight: 700; letter-spacing: .12em; }
+.brand span { font-size: 9px; vertical-align: top; margin-left: 3px; }
+.nav-link { font-size: 13px; }
+.hero { min-height: 650px; padding: 105px 12vw 100px; position: relative; background: radial-gradient(ellipse at 78% 48%, #e7d7bd 0, transparent 34%), var(--cream); }
+.eyebrow { font-size: 10px; font-weight: 700; letter-spacing: .2em; color: var(--orange); }
+h1 { position: relative; z-index: 1; margin: 24px 0; font-size: clamp(58px, 8vw, 108px); line-height: .98; letter-spacing: -.065em; }
+h1 em { color: var(--green); font-family: 'Playfair Display', serif; font-weight: 600; }
+.intro { max-width: 390px; font-size: 16px; line-height: 1.8; color: #5d6258; }
+.cta { display: inline-flex; gap: 32px; align-items: center; margin-top: 24px; padding: 16px 20px; color: white; background: var(--green); border-radius: 3px; font-size: 12px; font-weight: 600; }
+.coffee-mark { position: absolute; width: 290px; height: 290px; right: 13%; top: 25%; display: grid; place-items: center; transform: rotate(-9deg); }
+.cup { width: 185px; height: 145px; position: relative; z-index: 1; border-radius: 12px 12px 75px 75px; background: linear-gradient(110deg,#fffdf8,#d9cbb6); box-shadow: 18px 24px 35px #55452b33; }
+.cup:after { content: ''; position: absolute; width: 62px; height: 62px; border: 15px solid #e5d8c5; border-radius: 50%; right: -48px; top: 24px; z-index: -1; }
+.coffee { position: absolute; top: 8px; left: 8px; right: 8px; height: 18px; border-radius: 50%; background: #49301f; }
+.saucer { position: absolute; width: 255px; height: 45px; bottom: 42px; border-radius: 50%; background: #e4d7c3; box-shadow: 0 18px 25px #55452b22; }
+.about { padding: 110px 12vw; background: var(--green); color: var(--cream); }
+.about h2 { font: 600 clamp(36px,5vw,62px)/1.12 'Playfair Display', serif; letter-spacing: -.03em; }
+.about > p:last-child { max-width: 530px; color: #d4d8cf; line-height: 1.8; }
+.footer { display: flex; justify-content: space-between; padding: 28px 7vw; font-size: 11px; color: #73776d; }
+@media (max-width: 700px) {
+  .nav { height: 70px; }
+  .hero { min-height: 760px; padding: 75px 8vw 340px; }
+  .coffee-mark { width: 230px; height: 230px; top: auto; bottom: 55px; right: 17%; transform: scale(.8) rotate(-9deg); }
+  .about { padding: 80px 8vw; }
+  .footer { gap: 12px; flex-direction: column; padding: 24px 8vw; }
+}
